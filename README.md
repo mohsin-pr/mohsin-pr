@@ -1,90 +1,117 @@
 <div align="center">
 
-  <h1>Hi 👋, I'm Muhammad Mohsin <span style="opacity:0.7;">(@mohsin-pr)</span></h1>
-  <h3>Full-Stack Software Engineer • AI & Computer Vision Builder • TechByMohsin</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=240&section=header&text=Muhammad%20Mohsin&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Engineer%20%E2%80%A2%20AI%20%26%20Computer%20Vision%20%E2%80%A2%20TechByMohsin&descSize=18&descAlignY=58" alt="header" width="100%"/>
 
-  <p>
-    Building scalable web applications, AI-powered tools, and clean user interfaces from Karachi, Pakistan.
-  </p>
+<a href="https://github.com/mohsin-pr">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Building+scalable+web+apps+%F0%9F%9A%80;Teaching+machines+to+see+%F0%9F%91%81%EF%B8%8F;AI-powered+tools+%7C+Clean+UI+%7C+Solid+Backends;Based+in+Karachi%2C+Pakistan+%F0%9F%87%B5%F0%9F%87%B0" alt="Typing SVG" />
+</a>
 
-  <p>
-    <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://github.com/mohsin-pr" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <a href="https://twitter.com/YOUR-TWITTER" target="_blank">
-      <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-    </a>
-    <a href="mailto:your-email@example.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20OPPORTUNITIES-00F5FF?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/LOCATION-KARACHI%2C%20PK-7B2FF7?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/FOCUS-AI%20%2B%20FULL--STACK-F107A3?style=for-the-badge&labelColor=0D1117" />
+
+<br/><br/>
+
+<a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/mohsin-pr"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://twitter.com/YOUR-TWITTER"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
----
+<br/>
 
-### 🛠️ Tech Stack
+## 🧠 `whoami`
+
+```python
+class Mohsin:
+    role     = "Full-Stack Software Engineer"
+    building = ["Web Apps", "AI Tools", "Computer Vision Systems"]
+    based_in = "Karachi, Pakistan 🇵🇰"
+    brand    = "TechByMohsin"
+    mindset  = "Ship clean. Scale smart. Keep learning."
+
+    def currently(self):
+        return "Exploring AI + Computer Vision and building production-grade products"
+```
+
+<br/>
+
+## ⚡ Tech Arsenal
 
 <div align="center">
 
-  **Frontend & UI**  
-  <br/>
-  <img src="https://skillicons.dev/icons?i=react,angular,nextjs,ts,js,tailwind,bootstrap&theme=dark" alt="Frontend Stack" />
-
-  <br/><br/>
-
-  **Backend & Databases**  
-  <br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,csharp,php,laravel,mongodb,mysql,mssql&theme=dark" alt="Backend and Database Stack" />
-
-  <br/><br/>
-
-  **AI, Computer Vision & Cloud**  
-  <br/>
-  <img src="https://skillicons.dev/icons?i=py,opencv,flask,git,github,azure,aws&theme=dark" alt="AI and Cloud Stack" />
+| | |
+|:--|:--|
+| **🎨 Frontend** | <img src="https://skillicons.dev/icons?i=react,angular,nextjs,ts,js,tailwind,bootstrap,html,css&theme=dark" /> |
+| **⚙️ Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,cs,php,laravel&theme=dark" /> |
+| **🗄️ Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&theme=dark" /> |
+| **🤖 AI & Vision** | <img src="https://skillicons.dev/icons?i=py,opencv,flask&theme=dark" /> |
+| **☁️ Cloud & Tools** | <img src="https://skillicons.dev/icons?i=git,github,azure,aws&theme=dark" /> |
 
 </div>
 
----
+<br/>
 
-### 🚀 Featured Work
-
-* **Multi-Vendor AI Store (`multi-vendor-ai-store`)** — Full-stack MERN e-commerce platform featuring role-based order management, cart/checkout flow, and AI-assisted product copy generation.
-* **AI & Computer Vision Systems** — Real-time object detection and web dashboard prototypes built with Python, OpenCV / YOLO, and modern web frontends.
-* **Full-Stack Web Apps** — End-to-end applications engineered with ASP.NET Core MVC, React, Angular, and relational/NoSQL databases.
-
----
-
-### 📊 GitHub Analytics
+## 🚀 Featured Projects
 
 <div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=mohsin-pr&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
-    alt="Mohsin's GitHub Stats"
-    height="165"
-  />
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=mohsin-pr&theme=tokyonight&hide_border=true"
-    alt="Mohsin's GitHub Streak"
-    height="165"
-  />
+
+<a href="https://github.com/mohsin-pr/multi-vendor-ai-store">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohsin-pr&repo=multi-vendor-ai-store&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" />
+</a>
+<a href="https://github.com/mohsin-pr/Model-pothole">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohsin-pr&repo=Model-pothole&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" />
+</a>
+<a href="https://github.com/mohsin-pr/Model-pothol-UI">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohsin-pr&repo=Model-pothol-UI&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" />
+</a>
+<a href="https://github.com/mohsin-pr/Java-Buzz-Website">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohsin-pr&repo=Java-Buzz-Website&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" />
+</a>
+
 </div>
+
+| Project | What it does | Stack |
+|:--|:--|:--|
+| 🛒 **Multi-Vendor AI Store** | MERN e-commerce platform with role-based order management, cart/checkout flow and AI-assisted product copy | `MongoDB` `Express` `React` `Node.js` |
+| 🚧 **Pothole Detection** | Computer vision model for detecting potholes, paired with a web UI | `Python` `OpenCV` |
+| ☕ **Java Buzz Website** | Responsive coffee shop site with Leaflet map and dynamic JSON blog | `HTML` `CSS` `JS` |
+| 🧬 **Emotional State Simulator** | Interactive web simulation of emotional states | `HTML` `JS` |
+
+<br/>
+
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohsin-pr&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Top Languages"
-  />
+
+<img src="https://github-readme-stats.vercel.app/api?username=mohsin-pr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=7B2FF7" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohsin-pr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF" height="170" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=mohsin-pr&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=F107A3&currStreakLabel=00F5FF" width="80%" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsin-pr&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00F5FF&line=7B2FF7&point=ffffff" width="95%" />
+
 </div>
 
----
+<br/>
 
-### 💡 Quick Tips to Make the Whole Profile Pop
-* **Profile Picture & Name:** Screenshot mein abhi display name `mohsin-pr` aur avatar default/placeholder dikh raha hai — **Edit profile** mein ja kar apna full name (**Muhammad Mohsin**), bio, location (**Karachi, Pakistan**), aur ek crisp avatar/photo set karein.
-* **Pinned Repositories:** Abhi sirf 1 repo pinned hai — kam se kam **4–6 best repositories** pin karein (aur har repo mein acha `README.md` + live demo link rakhein).
-* **Links Replace Karein:** `YOUR-LINKEDIN`, `YOUR-TWITTER`, aur email ko apne real links se update kar dein.
+## 🤝 Let's Build Something
 
-Kya aap is README mein koi specific project ya link add karwana chahte hain, ya style ko aur zyada minimal/cyberpunk rakhna hai?
+> Got an idea, a product, or a vision problem to solve? Let's talk.
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Open%20to-Freelance%20%7C%20Collaboration%20%7C%20Full--Time-00F5FF?style=for-the-badge&labelColor=0D1117" />
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer" width="100%"/>
+
+</div>
