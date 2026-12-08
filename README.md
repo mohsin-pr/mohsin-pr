@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=240&section=header&text=Muhammad%20Mohsin&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Engineer%20%E2%80%A2%20AI%20%26%20Computer%20Vision%20%E2%80%A2%20TechByMohsin&descSize=18&descAlignY=58" alt="header" width="100%"/>
+<img src="./assets/header.svg" alt="Muhammad Mohsin - Full-Stack Engineer, AI and Computer Vision" width="100%"/>
 
 <a href="https://github.com/mohsin-pr">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Building+scalable+web+apps+%F0%9F%9A%80;Teaching+machines+to+see+%F0%9F%91%81%EF%B8%8F;AI-powered+tools+%7C+Clean+UI+%7C+Solid+Backends;Based+in+Karachi%2C+Pakistan+%F0%9F%87%B5%F0%9F%87%B0" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Building+scalable+web+apps+%F0%9F%9A%80;Teaching+machines+to+see+%F0%9F%91%81%EF%B8%8F;AI-powered+tools+%7C+Clean+UI+%7C+Solid+Backends;Based+in+Karachi%2C+Pakistan" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -29,7 +29,7 @@
 class Mohsin:
     role     = "Full-Stack Software Engineer"
     building = ["Web Apps", "AI Tools", "Computer Vision Systems"]
-    based_in = "Karachi, Pakistan 🇵🇰"
+    based_in = "Karachi, Pakistan"
     brand    = "TechByMohsin"
     mindset  = "Ship clean. Scale smart. Keep learning."
 
@@ -112,6 +112,6 @@ class Mohsin:
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer" width="100%"/>
+<sub>⚡ Built with passion by <b>Muhammad Mohsin</b> · TechByMohsin</sub>
 
 </div>
