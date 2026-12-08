@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Muhammad Mohsin - Full-Stack Engineer, AI and Computer Vision" width="100%"/>
+<a href="https://github.com/mohsin-pr">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&duration=3000&pause=1200&color=00F5FF&center=true&vCenter=true&width=900&height=90&lines=MUHAMMAD+MOHSIN;TechByMohsin;Full-Stack+Engineer" alt="Muhammad Mohsin" />
+</a>
 
 <a href="https://github.com/mohsin-pr">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Building+scalable+web+apps+%F0%9F%9A%80;Teaching+machines+to+see+%F0%9F%91%81%EF%B8%8F;AI-powered+tools+%7C+Clean+UI+%7C+Solid+Backends;Based+in+Karachi%2C+Pakistan" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=7B2FF7&center=true&vCenter=true&width=700&height=40&lines=Building+scalable+web+apps+%F0%9F%9A%80;Teaching+machines+to+see+%F0%9F%91%81%EF%B8%8F;AI-powered+tools+%7C+Clean+UI+%7C+Solid+Backends;Based+in+Karachi%2C+Pakistan" alt="Typing SVG" />
 </a>
 
 <br/>
